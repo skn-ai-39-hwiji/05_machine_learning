@@ -1,5 +1,6 @@
 .venv/
 .ipynb_checkpoints/
+.live_code_backup/
 __pycache__/
 outputs/
 .DS_Store
